@@ -3,7 +3,7 @@ import app from "./app.js";
 
 export const api = onRequest(
   {
-    region: "asia-south1",
+    region: "asia-southeast1",
   },
   app
 );
